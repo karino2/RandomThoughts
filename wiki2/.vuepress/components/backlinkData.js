@@ -255,6 +255,7 @@ export const backlinkData = {
 "生物学.md",
 ],
 "BigBaron.md": [
+"KyussFish.md",
 "SurfLog.md",
 "サーフボード.md",
 ],
