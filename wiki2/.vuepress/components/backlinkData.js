@@ -17,6 +17,7 @@ export const backlinkData = {
 "講義ノート.md",
 ],
 "KyussFish.md": [
+"2026年11月下旬の雑記.md",
 "SurfLog_202504から202512まで.md",
 "SurfLog_202604から202608まで.md",
 "サーフボード.md",
@@ -667,6 +668,7 @@ export const backlinkData = {
 "SurfLog_202504から202512まで.md",
 "SurfLog_202512から202603まで.md",
 "SurfLog_202604から202608まで.md",
+"SurfLog.md",
 "サーフボード.md",
 ],
 "【書籍】ビギナーズクラシック、平家物語.md": [
