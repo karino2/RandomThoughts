@@ -17,7 +17,6 @@ export const backlinkData = {
 "講義ノート.md",
 ],
 "KyussFish.md": [
-"2026年11月下旬の雑記.md",
 "SurfLog_202504から202512まで.md",
 "SurfLog_202604から202608まで.md",
 "サーフボード.md",
@@ -90,7 +89,6 @@ export const backlinkData = {
 "続ゆっくりじっくりイタリア語.md",
 ],
 "強化学習.md": [
-"2026年11月下旬の雑記.md",
 "FeatureMatching.md",
 "ImitationLearning.md",
 "MarkovDecisionProcess.md",
@@ -278,7 +276,6 @@ export const backlinkData = {
 "【書籍】ギャノング生理学.md",
 ],
 "SurfLog.md": [
-"2026年11月下旬の雑記.md",
 "Home.md",
 "SurfLog_202504から202512まで.md",
 "SurfLog_202512から202603まで.md",
@@ -2149,9 +2146,6 @@ export const backlinkData = {
 "技術的なメモ.md",
 "講義ノート.md",
 ],
-"2026年11月下旬の雑記.md": [
-"Home.md",
-],
 "基礎からのベイズ統計学.md": [
 "マルコフ連鎖.md",
 ],
@@ -2249,7 +2243,6 @@ export const backlinkData = {
 "Supernote.md",
 ],
 "PPO.md": [
-"2026年11月下旬の雑記.md",
 "PolicyGradient.md",
 "メモをアプリケーションに依存させたくない.md",
 "強化学習.md",
@@ -2828,7 +2821,6 @@ export const backlinkData = {
 "書籍.md",
 ],
 "MaximumEntropyInverseRL.md": [
-"2026年11月下旬の雑記.md",
 "ImitationLearning.md",
 ],
 "Transformer.md": [
@@ -3124,7 +3116,6 @@ export const backlinkData = {
 "雑多なメモ.md",
 ],
 "ニューエクスプレスインドネシア語.md": [
-"2026年11月下旬の雑記.md",
 "インドネシア語.md",
 "インドネシア語のしくみ.md",
 ],
@@ -3403,7 +3394,6 @@ export const backlinkData = {
 "テーブルエディタ.md",
 ],
 "BOOX.md": [
-"2026年11月下旬の雑記.md",
 "Kakito.md",
 "Rhinocs.md",
 "グッズ関連.md",
@@ -3424,6 +3414,9 @@ export const backlinkData = {
 "雑多なメモ.md",
 "【書籍】CodersAtWork.md",
 "【書籍】アドレナリンジャンキー.md",
+],
+"2026年12月上旬の雑記.md": [
+"Home.md",
 ],
 "Rhinocs_セットアップ.md": [
 "Rhinocs.md",
