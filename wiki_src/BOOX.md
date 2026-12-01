@@ -14,8 +14,10 @@ AndroidのE-inkデバイス。
 
 ## BOOX Go6 Gen2
 
-- [【6インチ】BOOX Go6Gen2 モノクロ電子ペーパータブレット – SKTNETSHOP](https://sktnetshop.com/products/boox-go6g2)
+- [BOOX Go6Gen2 – SKT株式会社](https://sktgroup.co.jp/go6gen2/)
+  - [【6インチ】BOOX Go6Gen2 モノクロ電子ペーパータブレット – SKTNETSHOP](https://sktnetshop.com/products/boox-go6g2)
 - 6インチ
+- RAM 3GB
 - 1448 × 1072（300ppi）
 - 1500mAh 
 - microSDカードスロット
