@@ -267,6 +267,7 @@ export const backlinkData = {
 "強化学習.md",
 ],
 "LenovoTabP12.md": [
+"2026年12月上旬の雑記.md",
 "Android.md",
 "PDF.md",
 "USB充電器.md",
