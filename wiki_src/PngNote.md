@@ -14,6 +14,15 @@ karino2が作っているONYX BOOX Note3用のノートアプリ。
 - 低機能で使っていて迷う所が無いような選択肢の少ないUI
 - 講義ノートなどを取るのに特化した機能＞[[講義ノート]]
 
+## ビュワー専用アプリ、PNViewerも作る
+
+PngNoteで描いたノートをスタイラスのないタブレットで確認したい事が結構あるので、
+描く機能を削って拡大縮小とかつけたPNViewerというブランチを作る。
+
+apkを置く場所はBOOX版の所に間借りしてしまおう。
+
+[Release v7 · karino2/PngNote](https://github.com/karino2/PngNote/releases/tag/v7)
+
 ## ロードをBookActivity側に移動 2026-10-17 (土)
 
 デバイス依存のCanvas側でいろいろ処理していたIO周りをActivity側に移動する。
