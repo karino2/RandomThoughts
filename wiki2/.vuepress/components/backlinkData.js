@@ -161,6 +161,7 @@ export const backlinkData = {
 "書籍.md",
 ],
 "ことたびインドネシア語.md": [
+"72パターンインドネシア語.md",
 "インドネシア語.md",
 "ニューエクスプレスインドネシア語.md",
 ],
@@ -276,6 +277,7 @@ export const backlinkData = {
 "【書籍】ギャノング生理学.md",
 ],
 "SurfLog.md": [
+"2026年12月上旬の雑記.md",
 "Home.md",
 "SurfLog_202504から202512まで.md",
 "SurfLog_202512から202603まで.md",
@@ -575,11 +577,11 @@ export const backlinkData = {
 "技術的なメモ.md",
 ],
 "【書籍】TheArtOfComputerProgramming.md": [
+"Doly.md",
 "アルゴリズム本.md",
 "技術的なメモ.md",
 "書籍.md",
 "【書籍】IntroductionToAlgorithms.md",
-"電子書籍.md",
 ],
 "機械学習.md": [
 "BPE.md",
@@ -1248,6 +1250,7 @@ export const backlinkData = {
 "ボツエッセイ.md",
 ],
 "PngNote.md": [
+"2026年12月上旬の雑記.md",
 "BOOX.md",
 "EjiCell.md",
 "GithubPages.md",
@@ -1574,6 +1577,7 @@ export const backlinkData = {
 "雑多なメモ.md",
 ],
 "インドネシア語.md": [
+"72パターンインドネシア語.md",
 "インドネシア語のしくみ.md",
 "インドネシア旅行.md",
 "ことたびインドネシア語.md",
@@ -2335,6 +2339,10 @@ export const backlinkData = {
 "マルコフ連鎖.md",
 "機械学習.md",
 ],
+"72パターンインドネシア語.md": [
+"2026年12月上旬の雑記.md",
+"インドネシア語.md",
+],
 "UFASアーキテクチャ.md": [
 "SAFToDo.md",
 "StorageAccessFramework.md",
@@ -2502,6 +2510,10 @@ export const backlinkData = {
 "Transformerブロック.md",
 "アテンション.md",
 "アテンションとセルフアテンション.md",
+],
+"Doly.md": [
+"72パターンインドネシア語.md",
+"電子書籍.md",
 ],
 "Folang.md": [
 "Folang過去ログ.md",
@@ -3021,6 +3033,9 @@ export const backlinkData = {
 "グッズ関連.md",
 "バイク.md",
 ],
+"引っ越し計画.md": [
+"雑多なメモ.md",
+],
 "VSCode.md": [
 "Cpp.md",
 "lazyjp.md",
@@ -3029,9 +3044,6 @@ export const backlinkData = {
 "VisualStudio.md",
 "Windows.md",
 "技術的なメモ.md",
-],
-"引っ越し計画.md": [
-"雑多なメモ.md",
 ],
 "【書籍】まつもとゆきひろ、言語のしくみ.md": [
 "技術的なメモ.md",
@@ -3049,6 +3061,7 @@ export const backlinkData = {
 "技術的なメモ.md",
 ],
 "電子書籍.md": [
+"Doly.md",
 "ニューエクスプレスインドネシア語.md",
 "雑多なメモ.md",
 ],
@@ -3083,7 +3096,7 @@ export const backlinkData = {
 "Folang過去ログ.md",
 ],
 "ニューエスクスプレスインドネシア語.md": [
-"電子書籍.md",
+"Doly.md",
 ],
 "VisualStudio.md": [
 "Cpp.md",
@@ -3117,12 +3130,16 @@ export const backlinkData = {
 ],
 "ニューエクスプレスインドネシア語.md": [
 "2026年12月上旬の雑記.md",
+"72パターンインドネシア語.md",
 "インドネシア語.md",
 "インドネシア語のしくみ.md",
 ],
 "実験経済学の手法に関する議論.md": [
 "【書籍】「学力」の経済学.md",
 "【書籍】世界一シンプルで科学的に証明された究極の食事.md",
+],
+"ニューエクスプレスインドネシア語.md": [
+"72パターンインドネシア語.md",
 ],
 "【書籍】患者の話は医師にどう聞こえるのか.md": [
 "書籍.md",
@@ -3295,6 +3312,7 @@ export const backlinkData = {
 "食事関連.md",
 ],
 "書籍.md": [
+"72パターンインドネシア語.md",
 "CoverAndThomas.md",
 "ExploringTypeScript.md",
 "Home.md",
