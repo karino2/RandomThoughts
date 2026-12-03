@@ -1,0 +1,15 @@
+[[強化学習]]の[[ImitationLearning]]の問題設定で、単に教師あり学習とみなしてポリシーを学習する、という手法。
+
+![imgs/ImitationLearning/0000.png](imgs/ImitationLearning/0000.png)
+![imgs/ImitationLearning/0001.png](imgs/ImitationLearning/0001.png)
+
+## DAGGER: Dataset Aggregation
+
+単純なBehavioral Cloningでは、学習したポリシーが見た事ない状態を生んでしまうのが問題なので、
+学習したポリシーが生んだシチュエーションでエキスパートがどう判断するか、
+のデータを逐次追加していくというのがDAGGER。
+追加した後のデータセット全体で学習し直す。
+
+![imgs/ImitationLearning/0002.png](imgs/ImitationLearning/0002.png)
+![imgs/ImitationLearning/0003.png](imgs/ImitationLearning/0003.png)
+

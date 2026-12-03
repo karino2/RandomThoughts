@@ -7,20 +7,10 @@
 
 ## Behavioral Cloning
 
-単純に教師あり学習としてポリシーを学習。
+[[BehavioralCloning]]、DAGGERも。
 
 ## Inverse RL
 
-stateとactionの系列からRを再現する、という手法。暗黙のRがあって、それを元に行動している、と想定して、このRを復元する、という考え。
-
-### Linear Feature Reward
-
-フィーチャーの線形和の形を仮定したモデル。
-
-### Feature Matching（Apprenticeship Learning）
-
-[[FeatureMatching]]
-
-## Maximum Entropy Inverse RL
-
-[[MaximumEntropyInverseRL]]
+- [[InverseRL]]
+  - [[FeatureMatching]]
+  - [[MaximumEntropyIRL]]
