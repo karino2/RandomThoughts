@@ -605,6 +605,7 @@ export const backlinkData = {
 "ImitationLearning.md",
 "InverseRL.md",
 "MaximumEntropyInverseRL.md",
+"強化学習.md",
 ],
 "R.md": [
 "技術的なメモ.md",
@@ -1516,12 +1517,6 @@ export const backlinkData = {
 "Transformer.md",
 "原論文から解き明かす生成AI.md",
 ],
-"一人読書会ライブ.md": [
-"LayerNormとTransformerブロック.md",
-"アテンションとセルフアテンション.md",
-"ライブ.md",
-"原論文から解き明かす生成AI.md",
-],
 "go.md": [
 "Wails.md",
 ],
@@ -1530,6 +1525,12 @@ export const backlinkData = {
 "SentencePiece.md",
 "アルゴリズム.md",
 "論文.md",
+],
+"一人読書会ライブ.md": [
+"LayerNormとTransformerブロック.md",
+"アテンションとセルフアテンション.md",
+"ライブ.md",
+"原論文から解き明かす生成AI.md",
 ],
 "Metal.md": [
 "CG.md",
@@ -2018,9 +2019,6 @@ export const backlinkData = {
 "MacBookAir.md": [
 "USB充電器.md",
 "ノートPC.md",
-],
-"MaximumEntropyIRL.md": [
-"ImitationLearning.md",
 ],
 "お絵描き雑談ライブ.md": [
 "お絵描きライブ.md",
@@ -2735,7 +2733,10 @@ export const backlinkData = {
 "生物学.md",
 ],
 "InverseRL.md": [
+"FeatureMatching.md",
 "ImitationLearning.md",
+"MaximumEntropyInverseRL.md",
+"強化学習.md",
 ],
 "平氏.md": [
 "【書籍】大いなる謎、平清盛.md",
@@ -2847,9 +2848,12 @@ export const backlinkData = {
 ],
 "BehavioralCloning.md": [
 "ImitationLearning.md",
+"強化学習.md",
 ],
 "MaximumEntropyInverseRL.md": [
+"ImitationLearning.md",
 "InverseRL.md",
+"強化学習.md",
 ],
 "Transformer.md": [
 "AttentionIsAllYouNeed.md",
