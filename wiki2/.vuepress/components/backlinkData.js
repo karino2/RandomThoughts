@@ -89,8 +89,10 @@ export const backlinkData = {
 "続ゆっくりじっくりイタリア語.md",
 ],
 "強化学習.md": [
+"BehavioralCloning.md",
 "FeatureMatching.md",
 "ImitationLearning.md",
+"InverseRL.md",
 "MarkovDecisionProcess.md",
 "MaximumEntropyInverseRL.md",
 "ModelFreePolicyEvaluation.md",
@@ -601,6 +603,7 @@ export const backlinkData = {
 ],
 "FeatureMatching.md": [
 "ImitationLearning.md",
+"InverseRL.md",
 "MaximumEntropyInverseRL.md",
 ],
 "R.md": [
@@ -695,7 +698,9 @@ export const backlinkData = {
 "OpenGL.md",
 ],
 "ImitationLearning.md": [
+"BehavioralCloning.md",
 "FeatureMatching.md",
+"InverseRL.md",
 "MaximumEntropyInverseRL.md",
 "強化学習.md",
 ],
@@ -749,12 +754,12 @@ export const backlinkData = {
 "リニアPCMレコーダー.md": [
 "グッズ関連.md",
 ],
+"茨城計画.md": [
+"ワーケーション.md",
+],
 "Wikiと手書きノートの融合.md": [
 "ノート.md",
 "パーソナルWikiの画像管理.md",
-],
-"茨城計画.md": [
-"ワーケーション.md",
 ],
 "Shell.md": [
 "embed用のシェルのような何か.md",
@@ -1465,11 +1470,11 @@ export const backlinkData = {
 "メモをアプリケーションに依存させたくない.md": [
 "ノート.md",
 ],
-"REINFORCE.md": [
-"時系列構造を考慮に入れたPolicyGradient法.md",
-],
 "一人読書会ライブ.md": [
 "原論文から解き明かす生成AI.md",
+],
+"REINFORCE.md": [
+"時系列構造を考慮に入れたPolicyGradient法.md",
 ],
 "【書籍】リヴァイアサン.md": [
 "社会科学.md",
@@ -1511,6 +1516,12 @@ export const backlinkData = {
 "Transformer.md",
 "原論文から解き明かす生成AI.md",
 ],
+"一人読書会ライブ.md": [
+"LayerNormとTransformerブロック.md",
+"アテンションとセルフアテンション.md",
+"ライブ.md",
+"原論文から解き明かす生成AI.md",
+],
 "go.md": [
 "Wails.md",
 ],
@@ -1519,12 +1530,6 @@ export const backlinkData = {
 "SentencePiece.md",
 "アルゴリズム.md",
 "論文.md",
-],
-"一人読書会ライブ.md": [
-"LayerNormとTransformerブロック.md",
-"アテンションとセルフアテンション.md",
-"ライブ.md",
-"原論文から解き明かす生成AI.md",
 ],
 "Metal.md": [
 "CG.md",
@@ -2013,6 +2018,9 @@ export const backlinkData = {
 "MacBookAir.md": [
 "USB充電器.md",
 "ノートPC.md",
+],
+"MaximumEntropyIRL.md": [
+"ImitationLearning.md",
 ],
 "お絵描き雑談ライブ.md": [
 "お絵描きライブ.md",
@@ -2726,6 +2734,9 @@ export const backlinkData = {
 "LabNotebook.md",
 "生物学.md",
 ],
+"InverseRL.md": [
+"ImitationLearning.md",
+],
 "平氏.md": [
 "【書籍】大いなる謎、平清盛.md",
 "日本史.md",
@@ -2834,8 +2845,11 @@ export const backlinkData = {
 "【書籍】スタンフォード式、疲れない体.md": [
 "書籍.md",
 ],
-"MaximumEntropyInverseRL.md": [
+"BehavioralCloning.md": [
 "ImitationLearning.md",
+],
+"MaximumEntropyInverseRL.md": [
+"InverseRL.md",
 ],
 "Transformer.md": [
 "AttentionIsAllYouNeed.md",
@@ -2954,9 +2968,6 @@ export const backlinkData = {
 "Calclark.md": [
 "自作アプリ.md",
 ],
-"JetpackCompose.md": [
-"Android.md",
-],
 "ConvS2S.md": [
 "ConvolutionalSequenceToSequenceLearning.md",
 "OnPositionEmbeddingsInBERT.md",
@@ -2966,6 +2977,9 @@ export const backlinkData = {
 "WikiNameの作り方.md",
 "機械翻訳.md",
 "原論文から解き明かす生成AI.md",
+],
+"JetpackCompose.md": [
+"Android.md",
 ],
 "SAFToDo.md": [
 "UFASアーキテクチャ.md",
