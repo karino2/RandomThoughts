@@ -2343,6 +2343,7 @@ export const backlinkData = {
 "72パターンインドネシア語.md": [
 "2026年12月上旬の雑記.md",
 "インドネシア語.md",
+"ニューエクスプレスインドネシア語.md",
 ],
 "UFASアーキテクチャ.md": [
 "SAFToDo.md",
