@@ -89,6 +89,7 @@ export const backlinkData = {
 "続ゆっくりじっくりイタリア語.md",
 ],
 "強化学習.md": [
+"2026年12月上旬の雑記.md",
 "BehavioralCloning.md",
 "FeatureMatching.md",
 "ImitationLearning.md",
