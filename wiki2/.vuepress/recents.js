@@ -2,8 +2,8 @@ export const recents = [
  {text: "Recents:",
    children: [
     {"link": "MaximumEntropyInverseRL.html", "text": "MaximumEntropyInverseRL"},
-    {"link": "FeatureMatching.html", "text": "FeatureMatching"},
     {"link": "LinearFeatureReward.html", "text": "LinearFeatureReward"},
+    {"link": "FeatureMatching.html", "text": "FeatureMatching"},
     {"link": "InverseRL.html", "text": "InverseRL"},
     {"link": "%E5%8E%9F%E8%AB%96%E6%96%87%E3%81%8B%E3%82%89%E8%A7%A3%E3%81%8D%E6%98%8E%E3%81%8B%E3%81%99%E7%94%9F%E6%88%90AI.html", "text": "原論文から解き明かす生成AI"},
     {"link": "%E6%89%8B%E6%9B%B8%E3%81%8D%E3%83%8E%E3%83%BC%E3%83%88.html", "text": "手書きノート"},
