@@ -1073,6 +1073,9 @@ export const backlinkData = {
 "技術的なメモ.md",
 "【書籍】RforDataScience.md",
 ],
+"InserseRL.md": [
+"FeatureMatching.md",
+],
 "【書籍】科学者たちが語る食欲.md": [
 "書籍.md",
 "【書籍】あなたの体は9割が細菌.md",
@@ -1520,6 +1523,12 @@ export const backlinkData = {
 "Transformer.md",
 "原論文から解き明かす生成AI.md",
 ],
+"一人読書会ライブ.md": [
+"LayerNormとTransformerブロック.md",
+"アテンションとセルフアテンション.md",
+"ライブ.md",
+"原論文から解き明かす生成AI.md",
+],
 "go.md": [
 "Wails.md",
 ],
@@ -1528,12 +1537,6 @@ export const backlinkData = {
 "SentencePiece.md",
 "アルゴリズム.md",
 "論文.md",
-],
-"一人読書会ライブ.md": [
-"LayerNormとTransformerブロック.md",
-"アテンションとセルフアテンション.md",
-"ライブ.md",
-"原論文から解き明かす生成AI.md",
 ],
 "Metal.md": [
 "CG.md",
