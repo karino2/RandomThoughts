@@ -279,5 +279,6 @@ RGBはCRTベースの話なので、より人間の知覚に沿った色空間�
 - [arxiv: 2303.08774 GPT-4 Technical Report](https://arxiv.org/abs/2303.08774)
 - [[強化学習]]
 - [arxiv: 1706.03741 Deep reinforcement learning from human preferences](https://arxiv.org/abs/1706.03741)
+- [arxiv: 2203.02155 Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155)
 
 式4.16で $X'X^T$ などの項がいらないのは何故か？
