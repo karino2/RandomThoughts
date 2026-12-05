@@ -7,14 +7,15 @@ karino2が作っているONYX BOOX Note3用のノートアプリ。
 - [blog: PngNoteLoupe](https://karino2.github.io/2021/08/19/pngnoteloupe.html) Android用の拡大機能のプロトタイプ
 - [[GithubPagesGallery]]を公開に使っている。
 
-### コンセプト
+## コンセプト
 
 - BOOXのNote3でペンが快適に使える事
+  - 今は[[Supernote]]メインになっている
 - 単なるpngの連番ファイルとディレクトリ
 - 低機能で使っていて迷う所が無いような選択肢の少ないUI
 - 講義ノートなどを取るのに特化した機能＞[[講義ノート]]
 
-## ビュワー専用アプリ、PNViewerも作る
+## ビュワー専用アプリ、PNViewerも作る 2026-12-02 (水)
 
 PngNoteで描いたノートをスタイラスのないタブレットで確認したい事が結構あるので、
 描く機能を削って拡大縮小とかつけたPNViewerというブランチを作る。
@@ -22,6 +23,13 @@ PngNoteで描いたノートをスタイラスのないタブレットで確認�
 apkを置く場所はBOOX版の所に間借りしてしまおう。
 
 [Release v7 · karino2/PngNote](https://github.com/karino2/PngNote/releases/tag/v7)
+
+## 半ページシフトの仕様変更 2026-12-05 (土)
+
+使っていていつも同じ操作をする事に気づいたので、デフォルトの挙動をそう変える。
+
+1. 最後のページでシフトハーフしたら次のページを足す
+2. シフトハーフを解除したら行くページは次のページ
 
 ## ロードをBookActivity側に移動 2026-10-17 (土)
 
