@@ -26,10 +26,22 @@ R自体の再現が完全でなくてもポリシーが十分に良いと保障�
 
 ![imgs/ImitationLearning/0008.png](imgs/ImitationLearning/0008.png)
 
+これは[[LinearFeatureReward]]でも出てきた $\mu$ で、デモンストレーションのデータではフィーチャーのカウント。
+算出しているポリシーからはstate（に対応するフィーチャー）の期待値となる。
+
 Feature MatchingはFeature Expectationを一致させるようにウェイトのwを選び、そのRに対してRLでポリシーを学習する手法、と言える。
 
-フィーチャーをマッチさせる、と言いながら $\mu$ を一致させているのがちょっと分かりにくいが、
-ようするに $\mu$ はフィーチャーの期待値、ということだ。
+Feature Expectationを一致させる、というのは、デモンストレーションからカウントしたstateと期待値を一致させていく、ということになる。
+
+### フィーチャーマッチングの例
+
+[Lecture 21 Maximum Entropy Inverse RL, Adversarial imitation learning - YouTube](https://www.youtube.com/watch?v=oYQupraTcVc&list=PLpIxOj-HnDsNfvOwRKLsUobmnF2J1l5oV&index=23) この動画で、例示されている文章は分かりやすい。
+
+実際の人間のドライバーの運転と同じ目的地にたどり着くために、
+ドライバーが道を130km走って橋を10個越えたら、
+ポリシーから期待される結果も130km走って橋を10個越える、という風になるようにする、というような例が6:28のあたりで述べられている。
+
+フィーチャーというのがstateからそうしたカウント出来る具体的な何かで、それをカウントしてそのカウントがマッチするようなポリシーを学習する、というのがフィーチャーマッチングという話のようだ。
 
 ## 解釈
 

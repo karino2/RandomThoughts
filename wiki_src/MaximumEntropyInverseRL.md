@@ -3,6 +3,7 @@
 
 - [Stanford CS234 Reinforcement Learning I Offline RL 1 I 2024 I Lecture 8 - YouTube](https://www.youtube.com/watch?v=IEbuJtjqtMU&list=PLoROMvodv4rN4wG6Nk6sNpTEbuOSosZdX&index=8)
 - [Maximum Entropy Inverse Reinforcement Learning - AAAI08-227.pdf](https://cdn.aaai.org/AAAI/2008/AAAI08-227.pdf)
+- [arxiv: 1603.00448 Guided Cost Learning: Deep Inverse Optimal Control via Policy Optimization](https://arxiv.org/abs/1603.00448) 
 
 ## モチベーション
 
