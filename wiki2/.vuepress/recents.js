@@ -1,9 +1,10 @@
 export const recents = [
  {text: "Recents:",
    children: [
+    {"link": "MaximumEntropyInverseRL.html", "text": "MaximumEntropyInverseRL"},
+    {"link": "FeatureMatching.html", "text": "FeatureMatching"},
     {"link": "LinearFeatureReward.html", "text": "LinearFeatureReward"},
     {"link": "InverseRL.html", "text": "InverseRL"},
-    {"link": "FeatureMatching.html", "text": "FeatureMatching"},
     {"link": "%E5%8E%9F%E8%AB%96%E6%96%87%E3%81%8B%E3%82%89%E8%A7%A3%E3%81%8D%E6%98%8E%E3%81%8B%E3%81%99%E7%94%9F%E6%88%90AI.html", "text": "原論文から解き明かす生成AI"},
     {"link": "%E6%89%8B%E6%9B%B8%E3%81%8D%E3%83%8E%E3%83%BC%E3%83%88.html", "text": "手書きノート"},
     {"link": "%E3%83%8E%E3%83%BC%E3%83%88.html", "text": "ノート"},
@@ -15,7 +16,6 @@ export const recents = [
     {"link": "%E3%83%8D%E3%83%83%E3%83%88%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC.html", "text": "ネットスーパー"},
     {"link": "%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%E8%AA%9E.html", "text": "インドネシア語"},
     {"link": "%E5%BC%B7%E5%8C%96%E5%AD%A6%E7%BF%92.html", "text": "強化学習"},
-    {"link": "MaximumEntropyInverseRL.html", "text": "MaximumEntropyInverseRL"},
    ]
 }
 ]
