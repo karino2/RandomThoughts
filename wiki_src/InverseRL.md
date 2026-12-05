@@ -8,13 +8,7 @@ stateとactionの系列からRを再現する。
 
 ## Linear Feature Reward
 
-フィーチャーの線形和の形を仮定したモデル。
-
-![imgs/ImitationLearning/0004.png](imgs/ImitationLearning/0004.png)
-![imgs/ImitationLearning/0005.png](imgs/ImitationLearning/0005.png)
-
-$\mu(\pi)$ は動画内ではstate distributionと呼んでいた。$s_0$ から始まって $\pi$ での、割引率も踏まえたstateの分布。
-次の[[FeatureMatching]]にでてくる「FeatureExpectation」も同じものか。
+[[LinearFeatureReward]]
 
 ### Feature Matching（Apprenticeship Learning）
 
