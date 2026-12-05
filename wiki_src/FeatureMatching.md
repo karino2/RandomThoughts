@@ -59,4 +59,4 @@ Feature MatchingはFeature Expectationを一致させるようにウェイトの
 
 こうした曖昧さに対してのアプローチの一つに[[MaximumEntropyInverseRL]]がある。
 
-ちなみにGenerative adversarial imitation learningというアプローチもあるらしい。
+ちなみにGenerative adversarial imitation learningというアプローチもあるらしい。Gail（ゲイル）と動画内では呼んでいた。
