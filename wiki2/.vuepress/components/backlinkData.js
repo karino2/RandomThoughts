@@ -605,6 +605,7 @@ export const backlinkData = {
 "FeatureMatching.md": [
 "ImitationLearning.md",
 "InverseRL.md",
+"LinearFeatureReward.md",
 "MaximumEntropyInverseRL.md",
 "強化学習.md",
 ],
@@ -704,6 +705,7 @@ export const backlinkData = {
 "BehavioralCloning.md",
 "FeatureMatching.md",
 "InverseRL.md",
+"LinearFeatureReward.md",
 "MaximumEntropyInverseRL.md",
 "強化学習.md",
 ],
@@ -1072,9 +1074,6 @@ export const backlinkData = {
 "LinusPauling.md",
 "技術的なメモ.md",
 "【書籍】RforDataScience.md",
-],
-"InserseRL.md": [
-"FeatureMatching.md",
 ],
 "【書籍】科学者たちが語る食欲.md": [
 "書籍.md",
@@ -2747,6 +2746,7 @@ export const backlinkData = {
 "InverseRL.md": [
 "FeatureMatching.md",
 "ImitationLearning.md",
+"LinearFeatureReward.md",
 "MaximumEntropyInverseRL.md",
 "強化学習.md",
 ],
@@ -2863,8 +2863,10 @@ export const backlinkData = {
 "強化学習.md",
 ],
 "MaximumEntropyInverseRL.md": [
+"FeatureMatching.md",
 "ImitationLearning.md",
 "InverseRL.md",
+"LinearFeatureReward.md",
 "強化学習.md",
 ],
 "Transformer.md": [
@@ -3399,6 +3401,10 @@ export const backlinkData = {
 "深層学習.md",
 "生命の大進化40億年史.md",
 "論文.md",
+],
+"LinearFeatureReward.md": [
+"FeatureMatching.md",
+"InverseRL.md",
 ],
 "SwiftConcurrency.md": [
 "Python.md",
