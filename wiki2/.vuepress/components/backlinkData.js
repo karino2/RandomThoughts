@@ -102,6 +102,7 @@ export const backlinkData = {
 "PPO.md",
 "QLearning.md",
 "Q関数.md",
+"RLHF.md",
 "Value関数.md",
 "ベルマンバックアップ演算子.md",
 "モンテカルロPolicyEvaluation.md",
@@ -2891,6 +2892,9 @@ export const backlinkData = {
 ],
 "【書籍】イタリア語会話パーフェクトブック.md": [
 "イタリア語.md",
+],
+"RLHF.md": [
+"強化学習.md",
 ],
 "SAF.md": [
 "StorageAccessFramework.md",
