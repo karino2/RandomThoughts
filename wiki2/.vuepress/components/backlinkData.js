@@ -2863,6 +2863,7 @@ export const backlinkData = {
 "強化学習.md",
 ],
 "MaximumEntropyInverseRL.md": [
+"2026年12月上旬の雑記.md",
 "FeatureMatching.md",
 "ImitationLearning.md",
 "InverseRL.md",
