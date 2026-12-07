@@ -110,6 +110,7 @@ export const backlinkData = {
 "強化学習の用語定義.md",
 "原論文から解き明かす生成AI.md",
 "時系列構造を考慮に入れたPolicyGradient法.md",
+"多腕バンディット問題.md",
 ],
 "【書籍】ウォーキングの科学.md": [
 "オーディオブック.md",
@@ -873,6 +874,9 @@ export const backlinkData = {
 ],
 "【書籍】国家はなぜ衰退するのか.md": [
 "書籍.md",
+],
+"世界の言語シリーズインドネシア語.md": [
+"2026年12月上旬の雑記.md",
 ],
 "【書籍】ソーシャルメディアプリズム.md": [
 "インターネットリテラシー.md",
@@ -2656,6 +2660,7 @@ export const backlinkData = {
 "自作アプリ.md",
 ],
 "インドネシア旅行.md": [
+"Home.md",
 "インドネシア語.md",
 "ワーケーション.md",
 ],
@@ -2900,6 +2905,9 @@ export const backlinkData = {
 "StorageAccessFramework.md",
 "TeFWiki.md",
 "メモをアプリケーションに依存させたくない.md",
+],
+"多腕バンディット問題.md": [
+"RLHF.md",
 ],
 "プログラム雑談.md": [
 "Home.md",
