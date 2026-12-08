@@ -1,6 +1,7 @@
 export const recents = [
  {text: "Recents:",
    children: [
+    {"link": "%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%E8%AA%9E.html", "text": "インドネシア語"},
     {"link": "RLHF.html", "text": "RLHF"},
     {"link": "BradleyTerryModel.html", "text": "BradleyTerryModel"},
     {"link": "DeepReinforcementLearningFromHumanPreferences.html", "text": "DeepReinforcementLearningFromHumanPreferences"},
@@ -14,7 +15,6 @@ export const recents = [
     {"link": "Home.html", "text": "Home"},
     {"link": "%E5%BC%B7%E5%8C%96%E5%AD%A6%E7%BF%92.html", "text": "強化学習"},
     {"link": "%E6%89%8B%E6%9B%B8%E3%81%8D%E3%83%8E%E3%83%BC%E3%83%88.html", "text": "手書きノート"},
-    {"link": "%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%E8%AA%9E.html", "text": "インドネシア語"},
     {"link": "MaximumEntropyInverseRL.html", "text": "MaximumEntropyInverseRL"},
    ]
 }
