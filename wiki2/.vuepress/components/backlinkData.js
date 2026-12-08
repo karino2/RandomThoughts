@@ -292,6 +292,14 @@ export const backlinkData = {
 "サーフィン.md",
 "雑多なメモ.md",
 ],
+"40代のプログラマ目標.md": [
+"40代の働き方のスタイル.md",
+"フリーランスプログラマー.md",
+"プログラマライフ.md",
+"プログラミングエッセイ.md",
+"雑多なメモ.md",
+"【書籍】プログラミングの心理学.md",
+],
 "JavaScript.md": [
 "Electron.md",
 "EmbeddedLang.md",
@@ -301,14 +309,6 @@ export const backlinkData = {
 "VuePress.md",
 "zx.md",
 "技術的なメモ.md",
-],
-"40代のプログラマ目標.md": [
-"40代の働き方のスタイル.md",
-"フリーランスプログラマー.md",
-"プログラマライフ.md",
-"プログラミングエッセイ.md",
-"雑多なメモ.md",
-"【書籍】プログラミングの心理学.md",
 ],
 "配食のふれ愛.md": [
 "食事関連.md",
@@ -531,12 +531,12 @@ export const backlinkData = {
 "WiFIルーター.md": [
 "楽天モバイル.md",
 ],
-"homebrew.md": [
-"mdvtbl.md",
-],
 "囲碁エンジン評価.md": [
 "パオ碁.md",
 "囲碁.md",
+],
+"homebrew.md": [
+"mdvtbl.md",
 ],
 "【書籍】アドレナリンジャンキー.md": [
 "書籍.md",
@@ -1876,6 +1876,7 @@ export const backlinkData = {
 "雑多なメモ.md",
 ],
 "DeepReinforcementLearningFromHumanPreferences.md": [
+"BradleyTerryModel.md",
 "RLHF.md",
 "原論文から解き明かす生成AI.md",
 ],
@@ -2907,6 +2908,7 @@ export const backlinkData = {
 "イタリア語.md",
 ],
 "RLHF.md": [
+"BradleyTerryModel.md",
 "DeepReinforcementLearningFromHumanPreferences.md",
 "強化学習.md",
 "原論文から解き明かす生成AI.md",
@@ -2917,6 +2919,7 @@ export const backlinkData = {
 "メモをアプリケーションに依存させたくない.md",
 ],
 "多腕バンディット問題.md": [
+"BradleyTerryModel.md",
 "RLHF.md",
 ],
 "プログラム雑談.md": [
@@ -2959,6 +2962,9 @@ export const backlinkData = {
 "お絵描き.md",
 "お絵描き雑談ライブ.md",
 "水玉懐ゲー夜話.md",
+],
+"BradleyTerryModel.md": [
+"RLHF.md",
 ],
 "パソコンが欲しくなる作業.md": [
 "書きかけエッセイ.md",
