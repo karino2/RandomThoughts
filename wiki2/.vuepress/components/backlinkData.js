@@ -91,6 +91,7 @@ export const backlinkData = {
 "強化学習.md": [
 "2026年12月上旬の雑記.md",
 "BehavioralCloning.md",
+"DeepReinforcementLearningFromHumanPreferences.md",
 "FeatureMatching.md",
 "ImitationLearning.md",
 "InverseRL.md",
@@ -480,14 +481,14 @@ export const backlinkData = {
 "【書籍】患者の話は医師にどう聞こえるのか.md": [
 "医学.md",
 ],
+"医学.md": [
+"雑多なメモ.md",
+"生理学.md",
+],
 "RNFRedux.md": [
 "KyussFish.md",
 "SurfLog_202512から202603まで.md",
 "サーフボード.md",
-],
-"医学.md": [
-"雑多なメモ.md",
-"生理学.md",
 ],
 "USBチェッカー.md": [
 "USB充電器.md",
@@ -790,6 +791,7 @@ export const backlinkData = {
 "ApproximationBySuperpositionsOfASigmoidalFunction.md",
 "BatchNormalization.md",
 "ContextualCorrelatesOfSynonymy.md",
+"DeepReinforcementLearningFromHumanPreferences.md",
 "EnhancedSuffixArray.md",
 "GPT1論文.md",
 "LayerNormalization.md",
@@ -1698,6 +1700,7 @@ export const backlinkData = {
 "BERT.md",
 "ContextualCorrelatesOfSynonymy.md",
 "ConvS2S.md",
+"DeepReinforcementLearningFromHumanPreferences.md",
 "EnhancedSuffixArray.md",
 "GPT1論文.md",
 "Home.md",
@@ -1872,6 +1875,10 @@ export const backlinkData = {
 "仕事のやる気が出ない時対策.md": [
 "プログラミングエッセイ.md",
 "雑多なメモ.md",
+],
+"DeepReinforcementLearningFromHumanPreferences.md": [
+"RLHF.md",
+"原論文から解き明かす生成AI.md",
 ],
 "【書籍】TheArtOfMultiprocessorProgramming.md": [
 "技術的なメモ.md",
@@ -2901,6 +2908,7 @@ export const backlinkData = {
 "イタリア語.md",
 ],
 "RLHF.md": [
+"DeepReinforcementLearningFromHumanPreferences.md",
 "強化学習.md",
 "原論文から解き明かす生成AI.md",
 ],
