@@ -11,6 +11,10 @@
 ペアワイズの対象のどちらが良いか、というデータだけから、どうやって多腕バンディットのリワードを学習するか、という問題での、モデルの名前。
 ランク学習みたいな感じか。
 
+[[BradleyTerryModel]]
+
 ## PreferenceからRLのリワードへ
+
+[[BradleyTerryModel]]をRLに拡張する。
 
 [[DeepReinforcementLearningFromHumanPreferences]]
