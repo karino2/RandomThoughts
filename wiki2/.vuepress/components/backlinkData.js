@@ -796,6 +796,7 @@ export const backlinkData = {
 "LayerNormとTransformerブロック.md",
 "NeuralMachineTranslationOfRareWordsWithSubwordUnits.md",
 "PositionEmbeddings.md",
+"RLHF.md",
 "RoPE.md",
 "SentencePiece.md",
 "SoftMax.md",
@@ -2901,6 +2902,7 @@ export const backlinkData = {
 ],
 "RLHF.md": [
 "強化学習.md",
+"原論文から解き明かす生成AI.md",
 ],
 "SAF.md": [
 "StorageAccessFramework.md",
