@@ -1878,6 +1878,7 @@ export const backlinkData = {
 "DeepReinforcementLearningFromHumanPreferences.md": [
 "BradleyTerryModel.md",
 "RLHF.md",
+"強化学習.md",
 "原論文から解き明かす生成AI.md",
 ],
 "【書籍】TheArtOfMultiprocessorProgramming.md": [
@@ -2763,6 +2764,7 @@ export const backlinkData = {
 "生物学.md",
 ],
 "InverseRL.md": [
+"DeepReinforcementLearningFromHumanPreferences.md",
 "FeatureMatching.md",
 "ImitationLearning.md",
 "LinearFeatureReward.md",
@@ -2893,6 +2895,7 @@ export const backlinkData = {
 "AttentionIsAllYouNeed.md",
 "BERT.md",
 "ConvS2S.md",
+"DeepReinforcementLearningFromHumanPreferences.md",
 "GPT1論文.md",
 "LayerNormalization.md",
 "LayerNormとTransformerブロック.md",
@@ -2926,6 +2929,7 @@ export const backlinkData = {
 "多腕バンディット問題.md": [
 "BradleyTerryModel.md",
 "RLHF.md",
+"強化学習.md",
 ],
 "プログラム雑談.md": [
 "Home.md",
@@ -2969,7 +2973,9 @@ export const backlinkData = {
 "水玉懐ゲー夜話.md",
 ],
 "BradleyTerryModel.md": [
+"DeepReinforcementLearningFromHumanPreferences.md",
 "RLHF.md",
+"強化学習.md",
 ],
 "パソコンが欲しくなる作業.md": [
 "書きかけエッセイ.md",
