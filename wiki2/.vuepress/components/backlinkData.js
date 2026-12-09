@@ -92,6 +92,7 @@ export const backlinkData = {
 "2026年12月上旬の雑記.md",
 "BehavioralCloning.md",
 "DeepReinforcementLearningFromHumanPreferences.md",
+"DirectPreferenceOptimization.md",
 "FeatureMatching.md",
 "ImitationLearning.md",
 "InverseRL.md",
@@ -340,6 +341,9 @@ export const backlinkData = {
 "ノート.md",
 "講義ノート.md",
 "雑多なメモ.md",
+],
+"DeepReinforcementLearningFromHumanFeedback.md": [
+"DirectPreferenceOptimization.md",
 ],
 "目薬.md": [
 "グッズ関連.md",
@@ -1197,6 +1201,10 @@ export const backlinkData = {
 "【書籍】プログラミングの心理学.md": [
 "書籍.md",
 ],
+"DirectPreferenceOptimization.md": [
+"2026年12月上旬の雑記.md",
+"RLHF.md",
+],
 "パドリング.md": [
 "サーフィン.md",
 ],
@@ -1770,6 +1778,10 @@ export const backlinkData = {
 "【書籍】ウォーキングの科学.md": [
 "書籍.md",
 ],
+"伊豆白浜計画.md": [
+"ワーケーション.md",
+"奄美大島計画.md",
+],
 "マルコフ連鎖.md": [
 "CoverAndThomas.md",
 "HMM.md",
@@ -1779,10 +1791,6 @@ export const backlinkData = {
 "アルゴリズム.md",
 "一人読書会ライブ.md",
 "基礎からのベイズ統計学.md",
-],
-"伊豆白浜計画.md": [
-"ワーケーション.md",
-"奄美大島計画.md",
 ],
 "並列プログラム.md": [
 "Cpp.md",
@@ -2050,6 +2058,9 @@ export const backlinkData = {
 "【書籍】これからはじめるイタリア語入門.md": [
 "書籍.md",
 ],
+"伊豆の温泉計画.md": [
+"ワーケーション.md",
+],
 "サブWiki.md": [
 "GithubPages.md",
 "GitWiki.md",
@@ -2060,9 +2071,6 @@ export const backlinkData = {
 "サブWikiの公開手順.md",
 "講義ノート.md",
 "自作アプリ.md",
-],
-"伊豆の温泉計画.md": [
-"ワーケーション.md",
 ],
 "bulma.md": [
 "htmnix.md",
@@ -2918,6 +2926,7 @@ export const backlinkData = {
 "2026年12月上旬の雑記.md",
 "BradleyTerryModel.md",
 "DeepReinforcementLearningFromHumanPreferences.md",
+"DirectPreferenceOptimization.md",
 "強化学習.md",
 "原論文から解き明かす生成AI.md",
 ],
