@@ -1,4 +1,4 @@
-[[機械翻訳]]の決定版。[[機械学習]]。別名: [[AttentionIsAllYouNeed]]
+[[機械翻訳]]の決定版。[[機械学習]]。別名: [[AttentionIsAllYouNeed]]。2017年。
 
 - [arxiv:1706.03762 Attention Is All You Need](https://arxiv.org/abs/1706.03762)という[[論文]]で提唱された。
 - [The Annotated Transformer](https://nlp.seas.harvard.edu/annotated-transformer/)
