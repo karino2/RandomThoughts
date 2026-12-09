@@ -2293,6 +2293,9 @@ export const backlinkData = {
 "配食サービス.md",
 "配食のふれ愛.md",
 ],
+"ロマサガ3.md": [
+"Switch.md",
+],
 "インターネットリテラシー.md": [
 "雑多なメモ.md",
 "時間を置いて後からニュースを知る効用.md",
@@ -2723,6 +2726,7 @@ export const backlinkData = {
 "Switch.md": [
 "LittleWitchInTheWoods.md",
 "ゲーム.md",
+"ロマサガ3.md",
 "雑多なメモ.md",
 ],
 "【書籍】東大名物教授がゼミで教えている人生で大切なこと.md": [
