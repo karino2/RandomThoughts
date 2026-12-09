@@ -13,8 +13,12 @@
 
 [[BradleyTerryModel]]
 
-## PreferenceからRLのリワードへ
+## Deep Reinforcement Learning From Human Preferences
 
-[[BradleyTerryModel]]をRLに拡張する。
+[[BradleyTerryModel]]をRLに拡張する。PreferenceからRLのリワードへ。、概ね代表する論文の話なので論文名で。
 
 [[DeepReinforcementLearningFromHumanPreferences]]
+
+## Direct Preference Optimization
+
+[[DirectPreferenceOptimization]]
