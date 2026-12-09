@@ -2908,6 +2908,7 @@ export const backlinkData = {
 "イタリア語.md",
 ],
 "RLHF.md": [
+"2026年12月上旬の雑記.md",
 "BradleyTerryModel.md",
 "DeepReinforcementLearningFromHumanPreferences.md",
 "強化学習.md",
