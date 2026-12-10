@@ -6,6 +6,12 @@
 - [Karino2DIYApp/Musimegane: Android magnifier app](https://github.com/Karino2DIYApp/Musimegane) 虫眼鏡アプリ
 - [[目じす]]
 
+他にもOrganization下はだいたいこのアプリ。
+
+関連ブログ
+
+- [AndroidのDIYアプリで自分が気をつけている事 - なーんだ、ただの水たまりじゃないか](https://karino2.github.io/2026/12/10/android_diy_app_philosophy.html)
+
 ## モチベーション
 
 自作アプリをagentで作りまくるようになった結果、いちいちapkを作ったりするのが面倒になってきた。
