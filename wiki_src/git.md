@@ -18,6 +18,14 @@ sshでなくhttpsでcloneしてしまった場合にsshにしたり、forkして
 $ git remote set-url origin git@github.com:karino2/TeFWiki-Electron.git
 ```
 
+### あるアプリをforkして新しいアプリを作り始める手順
+
+- git cloneで別のディレクトリにclone
+- GitHubで新しいレポジトリを作りurlを作る
+- 上記のset-urlでurlを上書き
+- git tag -dでタグを削除
+- git fetch origin --prune でローカルディレクトリのremotes下の古い情報を削除
+
 ## レポジトリにあるファイルをローカルで変更するがgit statusとかには出さない
 
 update-indexでassume-unchangedを指定する。
