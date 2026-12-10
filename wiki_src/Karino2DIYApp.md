@@ -4,7 +4,7 @@
 
 - [[CropPagenate]]
 - [Karino2DIYApp/Musimegane: Android magnifier app](https://github.com/Karino2DIYApp/Musimegane) 虫眼鏡アプリ
-- [[目じす]]
+- [[目ジス]]
 
 他にもOrganization下はだいたいこのアプリ。
 
