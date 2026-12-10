@@ -2,8 +2,9 @@
 
 自分用のAndroidアプリを置くOrganizationとしてKarino2DIYAppというOrganizationを作った。[Karino2DIYApp repositories](https://github.com/orgs/Karino2DIYApp/repositories)
 
-- [Karino2DIYApp/CropPagenate](https://github.com/Karino2DIYApp/CropPagenate) PDF Reader
+- [[CropPagenate]]
 - [Karino2DIYApp/Musimegane: Android magnifier app](https://github.com/Karino2DIYApp/Musimegane) 虫眼鏡アプリ
+- [[目じす]]
 
 ## モチベーション
 
