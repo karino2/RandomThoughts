@@ -2,6 +2,7 @@ export const recents = [
  {text: "Recents:",
    children: [
     {"link": "%E7%9B%AE%E3%81%98%E3%81%99.html", "text": "目じす"},
+    {"link": "git.html", "text": "git"},
     {"link": "Karino2DIYApp.html", "text": "Karino2DIYApp"},
     {"link": "CropPagenate.html", "text": "CropPagenate"},
     {"link": "2026%E5%B9%B412%E6%9C%88%E4%B8%8A%E6%97%AC%E3%81%AE%E9%9B%91%E8%A8%98.html", "text": "2026年12月上旬の雑記"},
@@ -15,7 +16,6 @@ export const recents = [
     {"link": "BradleyTerryModel.html", "text": "BradleyTerryModel"},
     {"link": "%E4%B8%96%E7%95%8C%E3%81%AE%E8%A8%80%E8%AA%9E%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%E8%AA%9E.html", "text": "世界の言語シリーズインドネシア語"},
     {"link": "%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%E8%AA%9E.html", "text": "インドネシア語"},
-    {"link": "Switch.html", "text": "Switch"},
    ]
 }
 ]
