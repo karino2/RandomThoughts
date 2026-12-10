@@ -2,10 +2,10 @@ export const recents = [
  {text: "Recents:",
    children: [
     {"link": "%E7%9B%AE%E3%81%98%E3%81%99.html", "text": "目じす"},
-    {"link": "git.html", "text": "git"},
-    {"link": "Karino2DIYApp.html", "text": "Karino2DIYApp"},
     {"link": "CropPagenate.html", "text": "CropPagenate"},
     {"link": "2026%E5%B9%B412%E6%9C%88%E4%B8%8A%E6%97%AC%E3%81%AE%E9%9B%91%E8%A8%98.html", "text": "2026年12月上旬の雑記"},
+    {"link": "git.html", "text": "git"},
+    {"link": "Karino2DIYApp.html", "text": "Karino2DIYApp"},
     {"link": "%E3%83%AD%E3%83%9E%E3%82%B5%E3%82%AC3.html", "text": "ロマサガ3"},
     {"link": "RLHF.html", "text": "RLHF"},
     {"link": "DirectPreferenceOptimization.html", "text": "DirectPreferenceOptimization"},
