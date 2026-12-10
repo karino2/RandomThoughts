@@ -148,6 +148,11 @@ export const backlinkData = {
 "SurfLog.md",
 "SurfLogの過去ログ.md",
 ],
+"目ジス.md": [
+"2026年12月上旬の雑記.md",
+"CropPagenate.md",
+"Karino2DIYApp.md",
+],
 "【書籍】マンガキャラアタリ練習帳.md": [
 "お絵描き.md",
 "【書籍】へたっぴさんのための身体の描き方入門、アタリの取り方編.md",
@@ -2405,11 +2410,6 @@ export const backlinkData = {
 "実解析.md",
 "数学.md",
 ],
-"目じす.md": [
-"2026年12月上旬の雑記.md",
-"CropPagenate.md",
-"Karino2DIYApp.md",
-],
 "エアコン.md": [
 "グッズ関連.md",
 ],
@@ -2881,7 +2881,7 @@ export const backlinkData = {
 "技術的なメモ.md",
 "雑英辞郎.md",
 "写真mdメモ.md",
-"目じす.md",
+"目ジス.md",
 ],
 "そのうちやりたい事.md": [
 "AshX.md",
@@ -3381,7 +3381,7 @@ export const backlinkData = {
 "CropPagenate.md": [
 "2026年12月上旬の雑記.md",
 "Karino2DIYApp.md",
-"目じす.md",
+"目ジス.md",
 ],
 "BatchNormalization.md": [
 "LayerNormalization.md",
