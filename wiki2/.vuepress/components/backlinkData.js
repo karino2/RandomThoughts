@@ -89,7 +89,6 @@ export const backlinkData = {
 "続ゆっくりじっくりイタリア語.md",
 ],
 "強化学習.md": [
-"2026年12月上旬の雑記.md",
 "BehavioralCloning.md",
 "DeepReinforcementLearningFromHumanPreferences.md",
 "DirectPreferenceOptimization.md",
@@ -149,7 +148,6 @@ export const backlinkData = {
 "SurfLogの過去ログ.md",
 ],
 "目ジス.md": [
-"2026年12月上旬の雑記.md",
 "CropPagenate.md",
 "Karino2DIYApp.md",
 ],
@@ -173,7 +171,6 @@ export const backlinkData = {
 "書籍.md",
 ],
 "ことたびインドネシア語.md": [
-"2026年12月上旬の雑記.md",
 "72パターンインドネシア語.md",
 "インドネシア語.md",
 "ニューエクスプレスインドネシア語.md",
@@ -280,7 +277,6 @@ export const backlinkData = {
 "強化学習.md",
 ],
 "LenovoTabP12.md": [
-"2026年12月上旬の雑記.md",
 "Android.md",
 "PDF.md",
 "USB充電器.md",
@@ -291,7 +287,6 @@ export const backlinkData = {
 "【書籍】ギャノング生理学.md",
 ],
 "SurfLog.md": [
-"2026年12月上旬の雑記.md",
 "Home.md",
 "SurfLog_202504から202512まで.md",
 "SurfLog_202512から202603まで.md",
@@ -700,6 +695,7 @@ export const backlinkData = {
 "自作アプリ.md",
 "手書きノート.md",
 "【書籍】これからはじめるイタリア語入門.md",
+"単語帳.md",
 ],
 "PositionEmbeddings.md": [
 "ConvS2S.md",
@@ -888,7 +884,6 @@ export const backlinkData = {
 "書籍.md",
 ],
 "世界の言語シリーズインドネシア語.md": [
-"2026年12月上旬の雑記.md",
 "ニューエクスプレスインドネシア語.md",
 ],
 "【書籍】ソーシャルメディアプリズム.md": [
@@ -1201,6 +1196,9 @@ export const backlinkData = {
 "edX.md",
 "FutureLearn.md",
 ],
+"2026年12月中旬の雑記.md": [
+"Home.md",
+],
 "生物学の大学レベルの入門を学ぶ意義.md": [
 "生物学.md",
 ],
@@ -1208,7 +1206,6 @@ export const backlinkData = {
 "書籍.md",
 ],
 "DirectPreferenceOptimization.md": [
-"2026年12月上旬の雑記.md",
 "RLHF.md",
 ],
 "パドリング.md": [
@@ -1283,7 +1280,6 @@ export const backlinkData = {
 "ボツエッセイ.md",
 ],
 "PngNote.md": [
-"2026年12月上旬の雑記.md",
 "BOOX.md",
 "EjiCell.md",
 "GithubPages.md",
@@ -1674,6 +1670,11 @@ export const backlinkData = {
 "Shell.md",
 "技術的なメモ.md",
 ],
+"単語帳.md": [
+"2026年12月中旬の雑記.md",
+"Karino2DIYApp.md",
+"カキオク.md",
+],
 "【書籍】サピエンス全史.md": [
 "書籍.md",
 "【書籍】14歳から知る影響と連鎖の全世界史.md",
@@ -1831,7 +1832,6 @@ export const backlinkData = {
 "技術的なメモ.md",
 ],
 "手書きノート.md": [
-"2026年12月上旬の雑記.md",
 "ノート.md",
 ],
 "TypeScript.md": [
@@ -2309,7 +2309,6 @@ export const backlinkData = {
 "配食のふれ愛.md",
 ],
 "ロマサガ3.md": [
-"2026年12月上旬の雑記.md",
 "Switch.md",
 ],
 "インターネットリテラシー.md": [
@@ -2391,7 +2390,6 @@ export const backlinkData = {
 "機械学習.md",
 ],
 "72パターンインドネシア語.md": [
-"2026年12月上旬の雑記.md",
 "インドネシア語.md",
 "ニューエクスプレスインドネシア語.md",
 ],
@@ -2901,7 +2899,6 @@ export const backlinkData = {
 "強化学習.md",
 ],
 "MaximumEntropyInverseRL.md": [
-"2026年12月上旬の雑記.md",
 "FeatureMatching.md",
 "ImitationLearning.md",
 "InverseRL.md",
@@ -2932,7 +2929,6 @@ export const backlinkData = {
 "イタリア語.md",
 ],
 "RLHF.md": [
-"2026年12月上旬の雑記.md",
 "BradleyTerryModel.md",
 "DeepReinforcementLearningFromHumanPreferences.md",
 "DirectPreferenceOptimization.md",
@@ -3221,7 +3217,6 @@ export const backlinkData = {
 "雑多なメモ.md",
 ],
 "ニューエクスプレスインドネシア語.md": [
-"2026年12月上旬の雑記.md",
 "72パターンインドネシア語.md",
 "インドネシア語.md",
 "インドネシア語のしくみ.md",
@@ -3379,7 +3374,6 @@ export const backlinkData = {
 "技術的なメモ.md",
 ],
 "CropPagenate.md": [
-"2026年12月上旬の雑記.md",
 "Karino2DIYApp.md",
 "目ジス.md",
 ],
@@ -3506,7 +3500,6 @@ export const backlinkData = {
 "食事関連.md",
 ],
 "世界の言語シリーズインドネシア語.md": [
-"2026年12月上旬の雑記.md",
 "インドネシア語.md",
 ],
 "ソフトボード.md": [
@@ -3540,9 +3533,6 @@ export const backlinkData = {
 "雑多なメモ.md",
 "【書籍】CodersAtWork.md",
 "【書籍】アドレナリンジャンキー.md",
-],
-"2026年12月上旬の雑記.md": [
-"Home.md",
 ],
 "Rhinocs_セットアップ.md": [
 "Rhinocs.md",
