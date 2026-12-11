@@ -1613,6 +1613,7 @@ export const backlinkData = {
 "ことたびインドネシア語.md",
 "ニューエクスプレスインドネシア語.md",
 "雑多なメモ.md",
+"世界の言語シリーズインドネシア語.md",
 ],
 "風神録.md": [
 "ゆっくり実況.md",
@@ -1674,6 +1675,7 @@ export const backlinkData = {
 "2026年12月中旬の雑記.md",
 "Karino2DIYApp.md",
 "カキオク.md",
+"世界の言語シリーズインドネシア語.md",
 ],
 "【書籍】サピエンス全史.md": [
 "書籍.md",
@@ -2392,11 +2394,13 @@ export const backlinkData = {
 "72パターンインドネシア語.md": [
 "インドネシア語.md",
 "ニューエクスプレスインドネシア語.md",
+"世界の言語シリーズインドネシア語.md",
 ],
 "UFASアーキテクチャ.md": [
 "SAFToDo.md",
 "StorageAccessFramework.md",
 "Syncthing.md",
+"インドネシア語.md",
 "てきすとTL.md",
 "技術的なメモ.md",
 "写真mdメモ.md",
@@ -3082,6 +3086,10 @@ export const backlinkData = {
 "サブWikiをTeFWIkiの外部機能に出来ないか.md": [
 "サブWiki.md",
 ],
+"SM2.md": [
+"カキオク.md",
+"単語帳.md",
+],
 "クイックスケッチ2周目.md": [
 "たてなか流クイックスケッチ.md",
 ],
@@ -3458,6 +3466,7 @@ export const backlinkData = {
 "【書籍】本当に役立つ栄養学.md",
 "【書籍】魔法の人物ドローイング.md",
 "深層学習.md",
+"世界の言語シリーズインドネシア語.md",
 "生命の大進化40億年史.md",
 "論文.md",
 ],
