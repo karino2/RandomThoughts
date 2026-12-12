@@ -950,7 +950,6 @@ export const backlinkData = {
 "技術的なメモ.md",
 ],
 "てきすとTL.md": [
-"2026年12月中旬の雑記.md",
 "FDroid.md",
 "GitHubを使ったSNSを考える.md",
 "MDDeck.md",
@@ -1738,6 +1737,7 @@ export const backlinkData = {
 "書籍.md",
 ],
 "Rhinocs.md": [
+"2026年12月中旬の雑記.md",
 "BOOX.md",
 "Rhino.md",
 "Rhinocs_セットアップ.md",
