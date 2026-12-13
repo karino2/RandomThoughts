@@ -3514,6 +3514,7 @@ export const backlinkData = {
 "世界の言語シリーズインドネシア語.md": [
 "2026年12月中旬の雑記.md",
 "インドネシア語.md",
+"単語帳.md",
 ],
 "ソフトボード.md": [
 "KumaFish.md",
