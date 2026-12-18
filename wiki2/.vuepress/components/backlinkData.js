@@ -266,7 +266,7 @@ export const backlinkData = {
 ],
 "BigBaron.md": [
 "KyussFish.md",
-"SurfLog.md",
+"SurfLog_202609から202612まで.md",
 "サーフボード.md",
 ],
 "SARSA.md": [
@@ -287,9 +287,11 @@ export const backlinkData = {
 "【書籍】ギャノング生理学.md",
 ],
 "SurfLog.md": [
+"2026年12月中旬の雑記.md",
 "Home.md",
 "SurfLog_202504から202512まで.md",
 "SurfLog_202512から202603まで.md",
+"SurfLog_202609から202612まで.md",
 "SurfLogの過去ログ.md",
 "サーフィン.md",
 "雑多なメモ.md",
@@ -682,7 +684,7 @@ export const backlinkData = {
 "SurfLog_202504から202512まで.md",
 "SurfLog_202512から202603まで.md",
 "SurfLog_202604から202608まで.md",
-"SurfLog.md",
+"SurfLog_202609から202612まで.md",
 "サーフボード.md",
 ],
 "【書籍】ビギナーズクラシック、平家物語.md": [
@@ -2237,6 +2239,9 @@ export const backlinkData = {
 "NuGet.md",
 "自作アプリ.md",
 ],
+"SurfLog_202609から202612まで.md": [
+"SurfLog.md",
+],
 "KyusFish.md": [
 "SurfLog_202604から202608まで.md",
 ],
@@ -3028,6 +3033,7 @@ export const backlinkData = {
 ],
 "HT2.md": [
 "SurfLog_202604から202608まで.md",
+"SurfLog_202609から202612まで.md",
 "SurfLog.md",
 "UberDriverJp.md",
 "サーフボード.md",
