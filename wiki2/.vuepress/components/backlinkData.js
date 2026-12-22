@@ -287,7 +287,7 @@ export const backlinkData = {
 "【書籍】ギャノング生理学.md",
 ],
 "SurfLog.md": [
-"2026年12月中旬の雑記.md",
+"2026年12月下旬の雑記.md",
 "Home.md",
 "SurfLog_202504から202512まで.md",
 "SurfLog_202512から202603まで.md",
@@ -1198,9 +1198,6 @@ export const backlinkData = {
 "edX.md",
 "FutureLearn.md",
 ],
-"2026年12月中旬の雑記.md": [
-"Home.md",
-],
 "生物学の大学レベルの入門を学ぶ意義.md": [
 "生物学.md",
 ],
@@ -1329,6 +1326,9 @@ export const backlinkData = {
 ],
 "【書籍】バカと無知.md": [
 "書籍.md",
+],
+"2026年12月下旬の雑記.md": [
+"Home.md",
 ],
 "漫画喫茶.md": [
 "雑多なメモ.md",
@@ -1674,7 +1674,6 @@ export const backlinkData = {
 "技術的なメモ.md",
 ],
 "単語帳.md": [
-"2026年12月中旬の雑記.md",
 "Karino2DIYApp.md",
 "カキオク.md",
 "世界の言語シリーズインドネシア語.md",
@@ -1739,7 +1738,6 @@ export const backlinkData = {
 "書籍.md",
 ],
 "Rhinocs.md": [
-"2026年12月中旬の雑記.md",
 "BOOX.md",
 "Rhino.md",
 "Rhinocs_セットアップ.md",
@@ -2317,7 +2315,6 @@ export const backlinkData = {
 "配食のふれ愛.md",
 ],
 "ロマサガ3.md": [
-"2026年12月中旬の雑記.md",
 "Switch.md",
 ],
 "インターネットリテラシー.md": [
@@ -3518,7 +3515,6 @@ export const backlinkData = {
 "食事関連.md",
 ],
 "世界の言語シリーズインドネシア語.md": [
-"2026年12月中旬の雑記.md",
 "インドネシア語.md",
 "単語帳.md",
 ],
