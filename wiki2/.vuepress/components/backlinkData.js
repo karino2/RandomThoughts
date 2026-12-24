@@ -2695,6 +2695,7 @@ export const backlinkData = {
 ],
 "インドネシア旅行.md": [
 "Home.md",
+"インドネシアを読み解く.md",
 "インドネシア語.md",
 "ワーケーション.md",
 ],
@@ -3092,6 +3093,10 @@ export const backlinkData = {
 "サブWikiをTeFWIkiの外部機能に出来ないか.md": [
 "サブWiki.md",
 ],
+"インドネシアを読み解く.md": [
+"2026年12月下旬の雑記.md",
+"インドネシア旅行.md",
+],
 "SM2.md": [
 "カキオク.md",
 "単語帳.md",
@@ -3333,6 +3338,10 @@ export const backlinkData = {
 "【書籍】人月の神話.md": [
 "技術的なメモ.md",
 ],
+"ロボット掃除機.md": [
+"グッズ関連.md",
+"ラック.md",
+],
 "BaseFood.md": [
 "2022年の花粉の記録.md",
 "kanau.md",
@@ -3357,10 +3366,6 @@ export const backlinkData = {
 "OpenGL.md": [
 "CG.md",
 "Shader.md",
-],
-"ロボット掃除機.md": [
-"グッズ関連.md",
-"ラック.md",
 ],
 "【書籍】2Dグラフィックスのしくみ.md": [
 "CG.md",
@@ -3427,6 +3432,7 @@ export const backlinkData = {
 "RandomThoughts.md",
 "TheNatureOfComputation.md",
 "イラストをそれっぽく描くコツ.md",
+"インドネシアを読み解く.md",
 "インドネシア語のしくみ.md",
 "オーディオブック.md",
 "ことたびインドネシア語.md",
