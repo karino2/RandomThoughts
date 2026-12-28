@@ -1,6 +1,7 @@
 export const recents = [
  {text: "Recents:",
    children: [
+    {"link": "%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%E6%97%85%E8%A1%8C.html", "text": "インドネシア旅行"},
     {"link": "%E8%87%AA%E4%BD%9C%E3%82%A2%E3%83%97%E3%83%AA.html", "text": "自作アプリ"},
     {"link": "%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%E8%AA%9E.html", "text": "インドネシア語"},
     {"link": "SurfLog.html", "text": "SurfLog"},
@@ -12,7 +13,6 @@ export const recents = [
     {"link": "%E5%8D%98%E8%AA%9E%E5%B8%B3.html", "text": "単語帳"},
     {"link": "%E4%B8%96%E7%95%8C%E3%81%AE%E8%A8%80%E8%AA%9E%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%E8%AA%9E.html", "text": "世界の言語シリーズインドネシア語"},
     {"link": "%E3%83%AD%E3%83%9E%E3%82%B5%E3%82%AC3.html", "text": "ロマサガ3"},
-    {"link": "%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%E6%97%85%E8%A1%8C.html", "text": "インドネシア旅行"},
     {"link": "%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8D%E3%82%B7%E3%82%A2%E3%82%92%E8%AA%AD%E3%81%BF%E8%A7%A3%E3%81%8F.html", "text": "インドネシアを読み解く"},
     {"link": "Home.html", "text": "Home"},
     {"link": "SurfLog_202609%E3%81%8B%E3%82%89202612%E3%81%BE%E3%81%A7.html", "text": "SurfLog_202609から202612まで"},
