@@ -22,7 +22,7 @@ $ git remote set-url origin git@github.com:karino2/TeFWiki-Electron.git
 
 - git cloneで別のディレクトリにclone
 - GitHubで新しいレポジトリを作りurlを作る
-- 上記のset-urlでurlを上書き
+- 上記のgit remote set-url originでurlを上書き
 - git tag -dでタグを削除
 - git fetch origin --prune でローカルディレクトリのremotes下の古い情報を削除
 
