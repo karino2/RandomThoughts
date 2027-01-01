@@ -290,7 +290,6 @@ export const backlinkData = {
 "【書籍】ギャノング生理学.md",
 ],
 "SurfLog.md": [
-"2026年12月下旬の雑記.md",
 "Home.md",
 "SurfLog_202504から202512まで.md",
 "SurfLog_202512から202603まで.md",
@@ -1330,9 +1329,6 @@ export const backlinkData = {
 "【書籍】バカと無知.md": [
 "書籍.md",
 ],
-"2026年12月下旬の雑記.md": [
-"Home.md",
-],
 "漫画喫茶.md": [
 "雑多なメモ.md",
 ],
@@ -2264,7 +2260,6 @@ export const backlinkData = {
 "技術的なメモ.md",
 ],
 "howmDF.md": [
-"2026年12月下旬の雑記.md",
 "自作アプリ.md",
 ],
 "ビデオカメラ.md": [
@@ -2695,7 +2690,6 @@ export const backlinkData = {
 "技術的なメモ.md",
 ],
 "てきすとでっき.md": [
-"2026年12月下旬の雑記.md",
 "howmDF.md",
 "htmnix.md",
 "MDDeck.md",
@@ -3108,7 +3102,6 @@ export const backlinkData = {
 "サブWiki.md",
 ],
 "インドネシアを読み解く.md": [
-"2026年12月下旬の雑記.md",
 "インドネシア旅行.md",
 "ちくま新書のインドネシア.md",
 ],
@@ -3178,6 +3171,9 @@ export const backlinkData = {
 "Kotlinリファレンスの和訳.md": [
 "Kotlin.md",
 "技術的なメモ.md",
+],
+"2027年1月上旬の雑記.md": [
+"Home.md",
 ],
 "Scoop.md": [
 "技術的なメモ.md",
