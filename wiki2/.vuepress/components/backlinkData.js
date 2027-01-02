@@ -2322,6 +2322,7 @@ export const backlinkData = {
 "配食のふれ愛.md",
 ],
 "ロマサガ3.md": [
+"2027年1月上旬の雑記.md",
 "Switch.md",
 ],
 "インターネットリテラシー.md": [
